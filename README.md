@@ -1,5 +1,9 @@
 # DevOps Capstone Project
 
+[![CI Build](https://github.com/enghanysaleh/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/enghanysaleh/devops-capstone-project/actions/workflows/ci-build.yaml)
+
+
+
 ## Customer Accounts Microservice
 
 A RESTful Customer Accounts microservice developed using Python, Flask, and SQLAlchemy.
