@@ -6,6 +6,7 @@ from flask_talisman import Talisman
 db = SQLAlchemy()
 talisman = Talisman()
 
+
 def create_app(test_config=None):
     app = Flask(__name__)
     app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///accounts.db"

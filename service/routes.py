@@ -2,6 +2,7 @@ from flask import request, jsonify
 from service import db
 from service.models import Account
 
+
 def register_routes(app):
 
     @app.route("/accounts", methods=["POST"])
