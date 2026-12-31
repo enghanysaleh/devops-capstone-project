@@ -1,0 +1,71 @@
+apiVersion: tekton.dev/v1
+kind: Pipeline
+metadata:
+  name: devops-capstone-pipeline
+spec:
+  workspaces:
+    - name: source
+  tasks:
+    - name: clone
+      taskRef:
+        kind: ClusterTask
+        name: git-clone
+      params:
+        - name: url
+          value: https://github.com/enghanysaleh/devops-capstone-project.git
+        - name: revision
+          value: main
+      workspaces:
+        - name: output
+          workspace: source
+
+    - name: lint
+      runAfter:
+        - clone
+      taskSpec:
+        workspaces:
+          - name: source
+        steps:
+          - name: flake8
+            image: python:3.9-slim
+            workingDir: $(workspaces.source.path)
+            script: |
+              #!/bin/sh
+              set -eu
+              export HOME=/tmp
+              export PYTHONUSERBASE=/tmp/python-user
+              export PATH=$PYTHONUSERBASE/bin:$PATH
+              python -m pip install --user --no-cache-dir flake8==6.1.0
+              python -m flake8 --max-line-length=127 .
+      workspaces:
+        - name: source
+          workspace: source
+
+    - name: tests
+      runAfter:
+        - lint
+      taskSpec:
+        workspaces:
+          - name: source
+        steps:
+          - name: nose
+            image: python:3.9-slim
+            workingDir: $(workspaces.source.path)
+            script: |
+              #!/bin/sh
+              set -eu
+              export HOME=/tmp
+              export PYTHONUSERBASE=/tmp/python-user
+              export PATH=$PYTHONUSERBASE/bin:$PATH
+              export PYTHONPATH=$(pwd)
+              echo "=== CURRENT DIRECTORY ==="
+              pwd
+              echo "=== FILES ==="
+              ls -la
+              echo "=== WORKSPACE FILES ==="
+              find /workspace -maxdepth 3 -name requirements.txt
+              python -m pip install --user --no-cache-dir -r requirements.txt
+              python -m nose -v tests
+      workspaces:
+        - name: source
+          workspace: source

@@ -1,0 +1,11 @@
+=== CAPSTONE DOCKER IMAGE ===
+Name: devops-capstone-project
+Tag: 1
+Image ID: sha256:ede57c7ad62e1d2b50ebd50a72e1d22180057f26fcf4d8ecc3b84ef47dd50d63
+Created: 2026-12-31T13:53:51.262104881Z
+Size (bytes): 166949892
+=== RUNNING CONTAINER ===
+Container: capstone-test
+Image: devops-capstone-project:1
+Status: Up About a minute
+Ports: 0.0.0.0:8081->8000/tcp, [::]:8081->8000/tcp

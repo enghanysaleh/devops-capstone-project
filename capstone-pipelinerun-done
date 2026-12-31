@@ -1,0 +1,201 @@
+[clone : prepare] 2026/12/31 14:32:37 Entrypoint initialization
+
+[clone : place-scripts] 2026/12/31 14:32:37 Decoded script /tekton/scripts/script-0-4khqg
+
+[clone : clone] + '[' false = true ']'
+[clone : clone] + '[' false = true ']'
+[clone : clone] + '[' false = true ']'
+[clone : clone] + CHECKOUT_DIR=/workspace/output/
+[clone : clone] + '[' true = true ']'
+[clone : clone] + cleandir
+[clone : clone] + '[' -d /workspace/output/ ']'
+[clone : clone] + rm -rf /workspace/output//Dockerfile /workspace/output//README.md /workspace/output//app.py /workspace/output//ci-workflow-done /workspace/output//requirements.txt /workspace/output//rest-create-done /workspace/output//rest-delete-done /workspace/output//rest-list-done /workspace/output//rest-read-done /workspace/output//rest-update-done /workspace/output//security-headers-done /workspace/output//service /workspace/output//setup.cfg /workspace/output//sitecustomize.py /workspace/output//tests /workspace/output//user-story.md
+[clone : clone] + rm -rf /workspace/output//.git /workspace/output//.github /workspace/output//.gitignore
+[clone : clone] + rm -rf '/workspace/output//..?*'
+[clone : clone] + test -z ''
+[clone : clone] + test -z ''
+[clone : clone] + test -z ''
+[clone : clone] + git config --global --add safe.directory /workspace/output
+[clone : clone] + /ko-app/git-init -url=https://github.com/enghanysaleh/devops-capstone-project.git -revision=main -refspec= -path=/workspace/output/ -sslVerify=true -submodules=true -depth=1 -sparseCheckoutDirectories=
+[clone : clone] {"level":"info","ts":1798727572.8796403,"caller":"git/git.go:200","msg":"Successfully cloned https://github.com/enghanysaleh/devops-capstone-project.git @ 33d33f32361b3dcfbc5a2b08b63bdfa9261a15f3 (grafted, HEAD, origin/main) in path /workspace/output/"}
+[clone : clone] {"level":"info","ts":1798727573.5557718,"caller":"git/git.go:239","msg":"Successfully initialized and updated submodules in path /workspace/output/"}
+[clone : clone] + cd /workspace/output/
+[clone : clone] ++ git rev-parse HEAD
+[clone : clone] + RESULT_SHA=33d33f32361b3dcfbc5a2b08b63bdfa9261a15f3
+[clone : clone] + EXIT_CODE=0
+[clone : clone] + '[' 0 '!=' 0 ']'
+[clone : clone] ++ git log -1 --pretty=%ct
+[clone : clone] + RESULT_COMMITTER_DATE=1798727475
+[clone : clone] + printf %s 1798727475
+[clone : clone] + printf %s 33d33f32361b3dcfbc5a2b08b63bdfa9261a15f3
+[clone : clone] + printf %s https://github.com/enghanysaleh/devops-capstone-project.git
+
+[lint : prepare] 2026/12/31 14:32:57 Entrypoint initialization
+
+[lint : place-scripts] 2026/12/31 14:32:57 Decoded script /tekton/scripts/script-0-lh8vb
+
+
+[lint : flake8] 2026/12/31 14:32:59 warning: unsuccessful cred copy: ".docker" from "/tekton/creds" to "/": unable to create destination directory: mkdir /.docker: permission denied
+[lint : flake8] Collecting flake8==6.1.0
+[lint : flake8]   Downloading flake8-6.1.0-py2.py3-none-any.whl (58 kB)
+[lint : flake8]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.3/58.3 kB 37.6 MB/s eta 0:00:00
+[lint : flake8] Collecting pycodestyle<2.12.0,>=2.11.0
+[lint : flake8]   Downloading pycodestyle-2.11.1-py2.py3-none-any.whl (31 kB)
+[lint : flake8] Collecting pyflakes<3.2.0,>=3.1.0
+[lint : flake8]   Downloading pyflakes-3.1.0-py2.py3-none-any.whl (62 kB)
+[lint : flake8]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 195.7 MB/s eta 0:00:00
+[lint : flake8] Collecting mccabe<0.8.0,>=0.7.0
+[lint : flake8]   Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+[lint : flake8] Installing collected packages: pyflakes, pycodestyle, mccabe, flake8
+[lint : flake8] Successfully installed flake8-6.1.0 mccabe-0.7.0 pycodestyle-2.11.1 pyflakes-3.1.0
+[lint : flake8] 
+[lint : flake8] [notice] A new release of pip is available: 23.0.1 -> 26.0.1
+[lint : flake8] [notice] To update, run: pip install --upgrade pip
+
+[tests : prepare] 2026/12/31 14:33:11 Entrypoint initialization
+
+[tests : place-scripts] 2026/12/31 14:33:12 Decoded script /tekton/scripts/script-0-nzsv5
+
+
+[tests : nose] 2026/12/31 14:33:14 warning: unsuccessful cred copy: ".docker" from "/tekton/creds" to "/": unable to create destination directory: mkdir /.docker: permission denied
+[tests : nose] === CURRENT DIRECTORY ===
+[tests : nose] /workspace/source
+[tests : nose] === FILES ===
+[tests : nose] total 80
+[tests : nose] drwxrwxrwx  6 nobody nogroup    4096 Dec 31 14:32 .
+[tests : nose] drwxrwsrwx. 3 root   1001750000   20 Dec 31 14:33 ..
+[tests : nose] drwxr-xr-x  8  65532      65532 4096 Dec 31 14:32 .git
+[tests : nose] drwxr-xr-x  3  65532      65532 4096 Dec 31 14:32 .github
+[tests : nose] -rw-r--r--  1  65532      65532  152 Dec 31 14:32 .gitignore
+[tests : nose] -rw-r--r--  1  65532      65532  190 Dec 31 14:32 Dockerfile
+[tests : nose] -rw-r--r--  1  65532      65532 1229 Dec 31 14:32 README.md
+[tests : nose] -rw-r--r--  1  65532      65532  118 Dec 31 14:32 app.py
+[tests : nose] -rw-r--r--  1  65532      65532  384 Dec 31 14:32 ci-workflow-done
+[tests : nose] -rw-r--r--  1  65532      65532  167 Dec 31 14:32 requirements.txt
+[tests : nose] -rw-r--r--  1  65532      65532  643 Dec 31 14:32 rest-create-done
+[tests : nose] -rw-r--r--  1  65532      65532 1194 Dec 31 14:32 rest-delete-done
+[tests : nose] -rw-r--r--  1  65532      65532  544 Dec 31 14:32 rest-list-done
+[tests : nose] -rw-r--r--  1  65532      65532  543 Dec 31 14:32 rest-read-done
+[tests : nose] -rw-r--r--  1  65532      65532  651 Dec 31 14:32 rest-update-done
+[tests : nose] -rw-r--r--  1  65532      65532  839 Dec 31 14:32 security-headers-done
+[tests : nose] drwxr-xr-x  2  65532      65532 4096 Dec 31 14:32 service
+[tests : nose] -rw-r--r--  1  65532      65532  278 Dec 31 14:32 setup.cfg
+[tests : nose] -rw-r--r--  1  65532      65532  136 Dec 31 14:32 sitecustomize.py
+[tests : nose] drwxr-xr-x  2  65532      65532 4096 Dec 31 14:32 tests
+[tests : nose] -rw-r--r--  1  65532      65532  394 Dec 31 14:32 user-story.md
+[tests : nose] === WORKSPACE FILES ===
+[tests : nose] /workspace/source/requirements.txt
+[tests : nose] Collecting Flask==2.3.3
+[tests : nose]   Downloading flask-2.3.3-py3-none-any.whl (96 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 96.1/96.1 kB 3.2 MB/s eta 0:00:00
+[tests : nose] Collecting Flask-SQLAlchemy==3.0.5
+[tests : nose]   Downloading flask_sqlalchemy-3.0.5-py3-none-any.whl (24 kB)
+[tests : nose] Collecting Flask-Cors==4.0.0
+[tests : nose]   Downloading Flask_Cors-4.0.0-py2.py3-none-any.whl (14 kB)
+[tests : nose] Collecting flask-talisman==1.1.0
+[tests : nose]   Downloading flask_talisman-1.1.0-py2.py3-none-any.whl (18 kB)
+[tests : nose] Collecting gunicorn==21.2.0
+[tests : nose]   Downloading gunicorn-21.2.0-py3-none-any.whl (80 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 157.0 MB/s eta 0:00:00
+[tests : nose] Collecting nose==1.3.7
+[tests : nose]   Downloading nose-1.3.7-py3-none-any.whl (154 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 154.7/154.7 kB 224.3 MB/s eta 0:00:00
+[tests : nose] Collecting pinocchio==0.4.3
+[tests : nose]   Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
+[tests : nose] Collecting coverage==7.3.2
+[tests : nose]   Downloading coverage-7.3.2-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (227 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 227.1/227.1 kB 147.6 MB/s eta 0:00:00
+[tests : nose] Collecting flake8==6.1.0
+[tests : nose]   Downloading flake8-6.1.0-py2.py3-none-any.whl (58 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.3/58.3 kB 147.0 MB/s eta 0:00:00
+[tests : nose] Collecting pylint==3.0.2
+[tests : nose]   Downloading pylint-3.0.2-py3-none-any.whl (510 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.6/510.6 kB 233.3 MB/s eta 0:00:00
+[tests : nose] Collecting Jinja2>=3.1.2
+[tests : nose]   Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 210.6 MB/s eta 0:00:00
+[tests : nose] Collecting click>=8.1.3
+[tests : nose]   Downloading click-8.1.8-py3-none-any.whl (98 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.2/98.2 kB 211.5 MB/s eta 0:00:00
+[tests : nose] Collecting importlib-metadata>=3.6.0
+[tests : nose]   Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+[tests : nose] Collecting Werkzeug>=2.3.7
+[tests : nose]   Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 141.0 MB/s eta 0:00:00
+[tests : nose] Collecting itsdangerous>=2.1.2
+[tests : nose]   Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+[tests : nose] Collecting blinker>=1.6.2
+[tests : nose]   Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+[tests : nose] Collecting sqlalchemy>=1.4.18
+[tests : nose]   Downloading sqlalchemy-2.0.59-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.4 MB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 211.7 MB/s eta 0:00:00
+[tests : nose] Collecting packaging
+[tests : nose]   Downloading packaging-26.3-py3-none-any.whl (129 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 130.0/130.0 kB 162.6 MB/s eta 0:00:00
+[tests : nose] Collecting colorama
+[tests : nose]   Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+[tests : nose] Collecting pycodestyle<2.12.0,>=2.11.0
+[tests : nose]   Downloading pycodestyle-2.11.1-py2.py3-none-any.whl (31 kB)
+[tests : nose] Collecting mccabe<0.8.0,>=0.7.0
+[tests : nose]   Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+[tests : nose] Collecting pyflakes<3.2.0,>=3.1.0
+[tests : nose]   Downloading pyflakes-3.1.0-py2.py3-none-any.whl (62 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 211.5 MB/s eta 0:00:00
+[tests : nose] Collecting astroid<=3.1.0-dev0,>=3.0.1
+[tests : nose]   Downloading astroid-3.0.3-py3-none-any.whl (275 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 275.2/275.2 kB 238.0 MB/s eta 0:00:00
+[tests : nose] Collecting isort<6,>=4.2.5
+[tests : nose]   Downloading isort-5.13.2-py3-none-any.whl (92 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.3/92.3 kB 196.7 MB/s eta 0:00:00
+[tests : nose] Collecting dill>=0.2
+[tests : nose]   Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 120.0/120.0 kB 87.8 MB/s eta 0:00:00
+[tests : nose] Collecting tomli>=1.1.0
+[tests : nose]   Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+[tests : nose] Collecting tomlkit>=0.10.1
+[tests : nose]   Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.5/55.5 kB 174.6 MB/s eta 0:00:00
+[tests : nose] Collecting typing-extensions>=3.10.0
+[tests : nose]   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 100.8 MB/s eta 0:00:00
+[tests : nose] Collecting platformdirs>=2.2.0
+[tests : nose]   Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
+[tests : nose] Collecting zipp>=3.20
+[tests : nose]   Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+[tests : nose] Collecting MarkupSafe>=2.0
+[tests : nose]   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+[tests : nose] Collecting greenlet>=1
+[tests : nose]   Downloading greenlet-3.2.5-cp39-cp39-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (587 kB)
+[tests : nose]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 587.5/587.5 kB 212.7 MB/s eta 0:00:00
+[tests : nose] Installing collected packages: nose, flask-talisman, zipp, typing-extensions, tomlkit, tomli, pyflakes, pycodestyle, platformdirs, packaging, mccabe, MarkupSafe, itsdangerous, isort, greenlet, dill, coverage, colorama, click, blinker, Werkzeug, sqlalchemy, pinocchio, Jinja2, importlib-metadata, gunicorn, flake8, astroid, pylint, Flask, Flask-SQLAlchemy, Flask-Cors
+[tests : nose] Successfully installed Flask-2.3.3 Flask-Cors-4.0.0 Flask-SQLAlchemy-3.0.5 Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 astroid-3.0.3 blinker-1.9.0 click-8.1.8 colorama-0.4.6 coverage-7.3.2 dill-0.4.1 flake8-6.1.0 flask-talisman-1.1.0 greenlet-3.2.5 gunicorn-21.2.0 importlib-metadata-8.7.1 isort-5.13.2 itsdangerous-2.2.0 mccabe-0.7.0 nose-1.3.7 packaging-26.3 pinocchio-0.4.3 platformdirs-4.4.0 pycodestyle-2.11.1 pyflakes-3.1.0 pylint-3.0.2 sqlalchemy-2.0.59 tomli-2.5.0 tomlkit-0.15.3 typing-extensions-4.16.0 zipp-3.23.1
+[tests : nose] 
+[tests : nose] [notice] A new release of pip is available: 23.0.1 -> 26.0.1
+[tests : nose] [notice] To update, run: pip install --upgrade pip
+[tests : nose] nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
+[tests : nose] nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
+[tests : nose] 
+[tests : nose] Account routes
+[tests : nose] [1;32m- create account[1;0m
+[tests : nose] [1;32m- delete account[1;0m
+[tests : nose] [1;32m- list accounts[1;0m
+[tests : nose] [1;32m- read account[1;0m
+[tests : nose] [1;32m- update account[1;0m
+[tests : nose] 
+[tests : nose] Security headers
+[tests : nose] [1;32m- cors headers[1;0m
+[tests : nose] [1;32m- security headers[1;0m
+[tests : nose] 
+[tests : nose] Name                  Stmts   Miss  Cover   Missing
+[tests : nose] ---------------------------------------------------
+[tests : nose] service/__init__.py      20      0   100%
+[tests : nose] service/models.py         7      0   100%
+[tests : nose] service/routes.py        33      9    73%   24, 29-33, 38-40
+[tests : nose] ---------------------------------------------------
+[tests : nose] TOTAL                    60      9    85%
+[tests : nose] ----------------------------------------------------------------------
+[tests : nose] Ran 7 tests in 0.269s
+[tests : nose] 
+[tests : nose] OK
+[tests : nose] 
+
