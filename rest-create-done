@@ -1,0 +1,16 @@
+=== CREATE ACCOUNT ===
+curl -i -X POST http://127.0.0.1:8000/accounts -H "Content-Type: application/json" -d '{"name":"Hany Test","email":"hany.test@example.com"}'
+HTTP/1.1 201 CREATED
+Server: Werkzeug/3.1.9 Python/3.10.12
+Date: Thu, 31 Dec 2026 12:55:23 GMT
+Content-Type: application/json
+Content-Length: 60
+Permissions-Policy: browsing-topics=()
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Referrer-Policy: strict-origin-when-cross-origin
+Access-Control-Allow-Origin: *
+Connection: close
+
+{"email":"hany.test@example.com","id":1,"name":"Hany Test"}

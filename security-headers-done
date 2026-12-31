@@ -1,0 +1,26 @@
+nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
+nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
+
+Account routes
+[1;32m- create account[1;0m
+[1;32m- delete account[1;0m
+[1;32m- list accounts[1;0m
+[1;32m- read account[1;0m
+[1;32m- update account[1;0m
+
+Security headers
+[1;32m- cors headers[1;0m
+[1;32m- security headers[1;0m
+
+Name                  Stmts   Miss  Cover   Missing
+---------------------------------------------------
+service/__init__.py      20      0   100%
+service/models.py         7      0   100%
+service/routes.py        33      9    73%   23, 28-32, 37-39
+---------------------------------------------------
+TOTAL                    60      9    85%
+----------------------------------------------------------------------
+Ran 7 tests in 0.086s
+
+OK
+

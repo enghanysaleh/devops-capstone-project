@@ -1,0 +1,35 @@
+=== DELETE ACCOUNT ===
+curl -i -X DELETE http://127.0.0.1:8000/accounts/1
+HTTP/1.1 204 NO CONTENT
+Server: Werkzeug/3.1.9 Python/3.10.12
+Date: Thu, 31 Dec 2026 12:58:10 GMT
+Content-Type: text/html; charset=utf-8
+Permissions-Policy: browsing-topics=()
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Referrer-Policy: strict-origin-when-cross-origin
+Access-Control-Allow-Origin: *
+Connection: close
+
+
+=== VERIFY DELETION ===
+curl -i -X GET http://127.0.0.1:8000/accounts/1
+HTTP/1.1 404 NOT FOUND
+Server: Werkzeug/3.1.9 Python/3.10.12
+Date: Thu, 31 Dec 2026 12:58:10 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 207
+Access-Control-Allow-Origin: *
+Permissions-Policy: browsing-topics=()
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Referrer-Policy: strict-origin-when-cross-origin
+Connection: close
+
+<!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
